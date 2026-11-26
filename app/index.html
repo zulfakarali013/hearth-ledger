@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hearth Ledger: a household budget that runs from its own files — ledger, envelope budget, bills calendar, savings goals, debt payoff planner, reports and a money guide.">
+<title>Hearth Ledger — household budget</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top" id="top">
+  <a class="brand" href="#/" aria-label="Hearth Ledger home"><span class="mark" aria-hidden="true">HL</span><span class="brand-text"><b>Hearth Ledger</b><small id="household-name">Household budget</small></span></a>
+  <nav class="nav" id="nav" aria-label="Pages"></nav>
+  <div class="top-tools"><select id="month-pick" aria-label="Month shown"></select><a class="btn primary" href="#/transactions?add=1" id="quick-add">+ Add</a></div>
+</header>
+<div class="audit" id="audit" aria-label="Self-checks"></div>
+<main id="app" tabindex="-1"><p class="loading">Opening your household ledger…</p></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<footer class="foot">Hearth Ledger keeps every figure in this browser (localStorage). Nothing is sent anywhere. Demo household: the Reyes family, 2 adults and 2 children.</footer>
+</body>
+</html>
